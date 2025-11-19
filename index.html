@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Higaonon</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+      <div class="video-container">
+        <button class="close-video" onclick="closeVideo()">×</button>
+        <div class="video-placeholder">
+          <h2>🎥 Welcome to Higaonon Heritage</h2>
+            <video controls autoplay><source src="media/Intro.mp4" type="video/mp4" /></video>
+          </p>
+          <button class="skip-video" onclick="closeVideo()">Continue to Website</button>
+        </div>
+      </div>
+    </div>
+    <header>
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon"></div>
+          <h1>Higaonon People</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#tradition">Tradition</a></li>
+            <li><a href="#acknowledgement">Acknowledgement</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <section id="home" class="hero">
+        <h2>DIGITAL CURATION OF THE HIGAONON SONGS AND DANCES: Nahilaran Dansolihon and Tablon, Cagayan de Oro City </h2>
+        <p>Dayon ug Ilha ang Tradisyonal nga mga Sayaw ug Awit sa Kulturanhung Katawhan nga Higaonon</p>
+        <br><br>
+        <button class="watch-btn" onclick="showVideo()">Watch Introduction Video</button>
+      </section>
+
+      <div class="flow-line"></div>
+
+      <section id="about" class="section">
+        <h3>The Higaonon</h3>
+
+        <!-- Image Slideshow -->
+        <div class="slideshow-container">
+          <div class="slide fade active">
+            <img src="media/first.png" alt="Higaonon Culture" />
+          </div>
+          <div class="slide fade active">
+            <img src="media/themonkey.png" alt="Higaonon Culture" />
+          </div>
+          <div class="slide fade">
+            <img src="media/rituwal.png" alt="Higaonon Landscape" />
+          </div>
+          <div class="slide fade">
+            <img src="media/color.png" alt="Higaonon Heritage" />
+          </div>
+
+          <!-- Navigation arrows -->
+          <button class="slide-prev" onclick="changeSlide(-1)">❮</button>
+          <button class="slide-next" onclick="changeSlide(1)">❯</button>
+
+          <!-- Dots indicator -->
+          <div class="slide-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+          </div>
+        </div>
+
+        <div class="placeholder-content">
+          <div class="about-card-text collapsed">
+            <p>
+              <strong>Who are the Higaonon People?</strong> The Higaonon, an indigenous people in the Philippines, 
+               are often known as "people of the living mountains" or "people of the wilderness,". They are deeply connected to the land and its spiritual
+               significance. Their rich cultural heritage is expressed through vibrant traditions, including unique songs and dances that 
+               tell stories of their history, beliefs, and relationship with nature. In this project, researchers focus specifically on
+                two communities in Cagayan de Oro City, Misamis Oriental, to document and preserve these traditional songs and dances, 
+                ensuring that these vital expressions of Higaonon identity continue to resonate for generations to come.
+            </p>
+          </div>
+          <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+        </div>
+
+        <div class="content-grid">
+          <div class="card">
+            <div class="card-icon">🏔️</div>
+            <h4>Our Land</h4>
+            <div class="about-card-text collapsed">
+              <p>
+                The Higaonon people are primarily found in the mountainous regions of North-Central Mindanao, 
+                particularly in areas such as Bukidnon, Agusan del Norte, Iligan Lanao del Norte and Misamis Oriental. <br><br>For this archive, the 
+                setting specifically focuses on <strong>Nahilaran Dansolihon and Tablon</strong>, both located in Cagayan de Oro City, Misamis Oriental, where
+                 Higaonon communities continue to preserve their traditions and connection to the land.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">👥</div>
+            <h4>Our People</h4>
+            <div class="about-card-text collapsed">
+              <p>
+                The Higaonon Indigenous People are among the major indigenous groups in Mindanao, known for their peaceful nature, 
+                strong kinship, and deep respect for the environment. Each Higaonon community is guided by traditional leaders known 
+                as the <strong>Datu</strong> (chieftain) and <strong>Bae</strong> (female leader), who uphold justice, unity, and the tribe’s customs. They also recognize 
+                the important role of the <strong>Baylan</strong> (spiritual leader or healer), who serves as the mediator between the people and the spirit 
+                world during rituals, healing ceremonies, and other significant community events.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🗣️</div>
+            <h4>Our Language</h4>
+            <div class="about-card-text collapsed">
+              <p>
+                The language spoken by the Higaonon people is known as <strong>Hinigaonon</strong> or <strong>Binukid</strong>. Binukid serves as a vital part of their identity, 
+                used in storytelling, oral traditions, and everyday communication. It reflects their deep connection to nature and cultural 
+                heritage.
+
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+        </div>
+      </section>
+
+
+
+<section id="about" class="section">
+        <h3>The Website</h3>
+        <div class="placeholder-content">
+          <div class="about-card-text collapsed">
+            <p>
+              This website <strong>serves as a digital repository dedicated to preserving the selected traditional songs and dances of the Higaonon
+               people</strong> from two specific locations within Cagayan de Oro City, Misamis Oriental, Philippines. This digital archive is a component of the thesis entitled <strong>“Digital 
+               Curation of the Selected Traditional Songs and Dances of the Higaonon tribe of Cagayan de Oro City: Preserving Cultural 
+               Heritage,"</strong> by 4th year students of Bachelor of Science in Technology Communication Management (BSTCM) of the University of Science 
+               and Technology of Southern Philippines (USTP), and is designed for educational purposes only.
+               <br><br>
+               Prior to development, the researchers secured the necessary approvals from the university and the National Commission on Indigenous Peoples-Region X (NCIP) with the help of 
+               the Higaonon people especially from Dansolihon, and importantly, obtained informed consent from the Higaonon communities 
+               of Nahilaran Dansolihon, and Tablon. This consent was formally documented through letters of agreement, underscoring the 
+               archive's commitment to ethical research practices and respect for indigenous knowledge. All data and content presented on 
+               this website regarding Higaonon songs and dances originate directly from the Higaonon people 
+               themselves, ensuring authenticity and cultural sensitivity. 
+                <br><br>
+               <strong> It is important to note
+                that the scope of this digital archive only focuses on the songs and dances, means, costumes and intruments are NOT included.</strong>
+                 Please contact us for permission to use the content for other purposes. 
+               <br><br>
+             
+              <strong>The research team also encourages viewers to approach the Higaonon performances and their descriptions with respect and understanding, 
+                acknowledging the diversity of cultural expression among Indigenous Cultural Communities/Indigenous Peoples  (ICCs/IPs). Daghang Salamat!</strong>
+            </p>
+          </div>
+          <button class="more-btn" onclick="toggleMore(this)">more</button>
+        </div>
+
+        <div class="content-grid">
+          <div class="card">
+            <div class="card-icon"><img src="media/purpose.png" alt="purpose" style="max-width: 60%; height: auto; border-radius: 5px;"></div>
+            <h4>Purpose</h4>
+            <div class="about-card-text collapsed">
+              <p>
+                The <strong>primary goal</strong> of this website is to digitally preserve and promote the selected traditional songs and dances of the Higaonon 
+                people from Cagayan de Oro City, specifically the ICCs IPs of Nahilaran Dansolihon and Tablon ensuring their accessibility for future generations. By creating a comprehensive online resource,
+                 we aim to educate a diverse audience – including students, researchers, and cultural enthusiasts – about the rich cultural 
+                 heritage of the Higaonon people, fostering appreciation and understanding of their unique traditions.
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+
+          <div class="card">
+            <div class="card-icon"><img src="media/content.png" alt="content" style="max-width: 60%; height: auto; border-radius: 5px;"></div>
+            <h4>Content Overview</h4>
+            <div class="about-card-text collapsed">
+              <p>
+               The core content of this website centers on the selected traditional songs and dances of the Higaonon people from Dansolihon and Tablon. 
+               Visitors will find audio recordings of representative songs from each location, offering a glimpse into the musical traditions 
+               of these communities. Furthermore, the website features video recordings of six (6) distinct dances: four (4) originating from Dansolihon
+                and two (2) from Tablon. These multimedia elements are complemented by textual descriptions, enriching the user experience and 
+                providing valuable context. <br><br><strong>All videos, photos, audios (music from tablon dances not included), and descriptions of the songs and dances related to the higaonon 
+                  indigenous people presented on this website are firsthand documentation by the research team; none were
+                taken online or other secondhand sources.</strong>
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+        </div>
+      </section>
+
+
+
+
+      <div class="flow-line"></div>
+
+      <section id="tradition" class="section">
+        <h3>Higaonon Traditional Dances</h3>
+        <div class="placeholder-content">
+          <p>
+            <strong>TRADITIONAL DANCES FROM NAHILARAN DANSOLIHON:</strong> Preservation-focused dances including Panaghiusa, 
+            Ibabasok, Saot, and Duwaya. These dances each has a very long history. 
+          </p>
+        </div>
+
+        <div class="tradition-grid">
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/ibabasok.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <h4>Ibabasok</h4>
+            <div class="about-card-text collapsed">
+            <p>
+              Kini nga sayaw, naghulagway sa tradisyonal nga pamaagi sa pagpananom og mais ug humay. <br><br>
+              <strong>(This dance depicts the traditional method of planting corn or upland rice.)</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="introductionVideo watch-btn" onclick="openVideoModal('media/ibabasok.mp4', 'Ibabasok')">Watch Full Video</button>
+          </div>
+          
+          <!-- Video 4 -->
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/Duway.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <h4>Duwaya</h4>
+            <div class="about-card-text collapsed">
+            <p>
+             Ang Duwaya mao ang tradisyonal nga ngalan sa mga lalaki nga adunay pito (7) ka asawa, tungod kay sa unang panahon sa tribong
+              Higaonon, usa ra ang lider (Datu), wala nay lain. Aduna siyay pito ka asawa nga motabang kaniya, tungod kay ang iyang mga 
+              responsibilidad isip lider nagpugong kaniya sa pag-atiman sa tanang buluhaton sa panimalay. Ang kamaguwangan nga asawa
+               magpabilin sa iyang kiliran, samtang ang uban nagdumala sa lain-laing mga buluhaton: ang usa nagtrabaho sa kusina, 
+               ang usa nag-atiman sa mga bisita, ang usa nagdumala sa panalapi, ug ang uban nag-atiman sa mga buluhaton ug uban pang mga katungdanan.<br>
+              <br><br><strong>(Duwaya is the traditional name for men who have seven (7) wives, because in the olden days of the Higaonon tribe, 
+           there is only one leader (Datu), no one else. He has seven wives who assist him, as his responsibilities as a leader prevent
+           him from attending to all household chores. The eldest wife remains by his side, while the others manage various tasks: 
+           one works in the kitchen, another attends to guests, one handles finances, and the others take care of errands and other duties.)</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="watch-btn" onclick="openVideoModal('media/Duway.mp4', 'Duwaya')">Watch Full Video</button>
+          </div>
+
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/war dance.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <h4>Saot</h4>
+            <div class="about-card-text collapsed">
+            <p>
+              Gipasundayag kini sa usa ka grupo sa mga lalaki uban sa mga katigulangan. Nagrepresentar ug nagpakita kini sa esensya 
+              kung unsaon paggamit ang ilang "bangkaw ug kalasag”. <br> <br>
+              <strong> (It is performed by a group of men with their elders. It represents and showcases the essence of how to use
+                 their “spear and shield” (From the Recognition Book of Nahilaran Dansolihon).)</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="watch-btn" onclick="openVideoModal('media/war dance.mp4', 'Saot')">Watch Full Video</button>
+          </div>
+
+          <!-- Video 6 -->
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/Panaghiusa.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <h4>Panaghiusa</h4>
+            <div class="about-card-text collapsed">
+            <p>
+              Kini nga sayaw nagpakita sa panaghiusa ug solidaridad sa mga katigulangan sa tribo sa Higaonon. Kini usa ka selebrasyon 
+              sa ilang kolektibong kaalam ug kabilin. <br><br>
+              <strong>(This dance represents the unity and solidarity among the elders of the Higaonon tribe. It's a celebration of their 
+                collective wisdom and heritage.)</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="watch-btn" onclick="openVideoModal('media/Panaghiusa.mp4', 'Panaghiusa')">Watch Full Video</button>
+          </div>
+        </div>
+
+
+
+        <div class="placeholder-content">
+          <p>
+            <strong> TRADITIONAL DANCES FROM TABLON:</strong> Preservation-focused dances of Binanog.
+        </div>
+
+        <div class="tradition-grid">
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/Binanog.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <h4>Binanog</h4>
+            <!-- <p>[PLACEHOLDER] Binanog description</p> -->
+            <button class="watch-btn" onclick="openVideoModal('media/Binanog.mp4', 'Binanog')">Watch Full Video</button>
+          </div>
+
+          <!-- Video 2 -->
+          <div class="tradition-item">
+            <div class="tradition-media">
+              <video controls>
+                <source src="media/hulaw.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <h4>Binanog</h4>
+            <!-- <p>[PLACEHOLDER] Binanogv2 description</p> -->
+            <button class="watch-btn" onclick="openVideoModal('media/Binanog (2).mp4', 'Binanogv2')">Watch Full Video</button>
+          </div>
+        </div>
+        <div class="placeholder-content">
+           <div class="about-card-text collapsed">
+          <p>
+            <strong>Binanog:</strong> Binanog - nagsundog sa pagbukhad sa mga pako sa usa ka langgam, nga lokal nga nailhan nga "banog". 
+            Ang Banog, kasagaran usa ka lokal nga langgam nga naglibot sa mga pananom sa mga mag-uuma aron manalipod gikan sa mga peste 
+            sama sa mga ilaga ug uban pa. Ang sayaw sa pagpangulitawo nga nagsundog sa paglupad ug mga lihok sa banog gitawag og binanog. 
+            Ang sayaw, nga ginahimo alang sa kalingawan ug mga simbolo nga rituwal sa pagpangulitawo, nagsundog sa mga lihok sa usa ka banog.
+             <br><br>
+            <strong>(Binanog- mimicking the spread of wings of a bird, locally known as "banog". Banog, usually a local bird that sorrounds 
+              the crop of the farmers for protection from pests like rats etc. The courtship dance that mimics the flight and motions of the 
+              hawk, or "banog," is called binanog. The dance, which is performed for amusement and symbolic courtship rituals, mimics the 
+              movements of a hawk.)
+            </strong>
+          </p>
+          </div>
+          <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+        </div>
+      </section>
+
+      <div class="flow-line"></div>
+
+      <section id="songs" class="section">
+        <h3>Traditional Songs</h3>
+        <div class="placeholder-content">
+          <p>
+            <strong>Summary: </strong> The higaonon songs from Nahilaran Dansolihon and Tablon doesn't have a specific or fixed lyrics of their song.
+
+          </p>
+        </div>
+
+        <div class="tradition-grid songs-grid">
+          <!-- Song 1 -->
+          <div class="tradition-item audio">
+            <div class="tradition-media audio-player">
+              <div class="audio-icon">♪</div>
+              <audio id="audio-1" controls>
+                <source src="media/Dalinday Sa Binukid.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+            <h4>Darinday Sa Binukid<br> by Thelma L. Dagunlay <br> (an elder of Nahilaran AD)</h4>
+             <div class="about-card-text collapsed">
+            <p>
+              Kini usa ka kanta nga nagasaysay og usa ka istorya o kasinatian. Kini adunay lain-laing kahulogan tungod kay nagdepende kini 
+              sa emosyon sa mag-aawit. Niini nga audio, si nanay Thelma - nga miawit sa kanta - gidedikar kini sa iyang inahan nga namatay 
+              na ug dili na mobalik. Matod niya “Pila na ka tuig ang nilabay nga dili sya mubalik maong gikanta nalang nako ni para 
+              pagpahinumdum sa iya.” <br>
+              <strong>(Is a song that tells a story or experience. It has different meaning because it depends on the singer’s emotion. 
+                In this audio, nanay Thelma- who sang the song dedicated this to her mother who passed away and won’t return. She said, 
+                "It's been many years since she left and hasn't come back, so I sang this song as a way to remember her.")</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="play-btn" onclick="toggleAudio('audio-1', this)"><span class="btn-icon">▶</span> Play Song</button>
+          </div>
+
+          <!--Song 2-->
+          <div class="tradition-item">
+            <div class="tradition-media">
+          <video controls>
+                <source src="media/Darinday.mp4" type="video/mp4" />
+              </video>
+          </div>
+           <h4>Darinday sa Binukid<br>by Thelma L. Dagunlay <br> (Video Version)</h4>
+             <div class="about-card-text collapsed">
+            <p>
+              Kini usa ka kanta nga nagasaysay og usa ka istorya o kasinatian. Kini adunay lain-laing kahulogan tungod kay nagdepende kini 
+              sa emosyon sa mag-aawit. Niini nga audio, si nanay Thelma - nga miawit sa kanta - gidedikar kini sa iyang inahan nga namatay 
+              na ug dili na mobalik. Matod niya “Pila na ka tuig ang nilabay nga dili sya mubalik maong gikanta nalang nako ni para 
+              pagpahinumdum sa iya.” <br>
+              <strong>(Is a song that tells a story or experience. It has different meaning because it depends on the singer’s emotion. 
+                In this audio, nanay Thelma- who sang the song dedicated this to her mother who passed away and won’t return. She said, 
+                "It's been many years since she left and hasn't come back, so I sang this song as a way to remember her.")</strong>
+            </p>
+            </div>
+            <button class="read-description-btn" onclick="toggleReadDescription(this)">Read description</button><br>
+            <button class="watch-btn" onclick="openVideoModal('media/Darinday.mp4', 'Darinday Sa Binukid')">Watch Full Video</button>
+          </div>
+
+
+          <!-- Song 3 -->
+          <div class="tradition-item audio">
+            <div class="tradition-media audio-player">
+              <div class="audio-icon">♪</div>
+              <audio id="audio-2" controls>
+                <source src="media/Asom.mp3" type="audio/mpeg" />
+              </audio>
+            </div>
+            <h4>Asom (Tablon) <br> by Anabelle </h4>
+            <p>
+              Hindu kaw asom kulomiko si hesus- asa man ta ugma kung mubalik ang Ginoo. <br>
+              <strong>(Where will we be tomorrow if the Lord returns?)</strong>
+
+            </p>
+            <button class="play-btn" onclick="toggleAudio('audio-2', this)"><span class="btn-icon">▶</span> Play Song</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="flow-line"></div>
+
+      <section id="acknowledgement" class="section">
+        <h3>Acknowledgement</h3>
+        <div class="placeholder-content">
+          <p> We express our sincere gratitude to the people who helped us to be able to established this digital archive, particularly the Higaonon communities of Nahilaran Dansolihon, and Tablon in Cagayan de Oro City 
+            for their invaluable contributions to this archive. Their willingness to share their traditional songs and dances, as well 
+            as their cultural knowledge and insights, has been essential to the creation of this website. We are deeply indebted to the 
+            elders, especially <strong>Bae Katiguman Veronica Suarez, Bae Rose, and Datu Ampoan</strong> from Dansolihon for sharing the more detailed 
+            history of their dances, as well as the community members, and the youths (performers and the group who played the instruments for their dance lead by
+             Lovely Enloran Tiguman), who generously shared their time and expertise.
+            Finally, we thank the members of the research team for their dedication and hard work in bringing this project to fruition.</p>
+        </div>
+
+        <div class="content-grid">
+          <div class="card">
+            <div class="card-icon">👨‍🔬</div>
+            <h4>Research Team</h4>
+            <div class="about-card-text collapsed">
+              <p><strong>Blanquero, Aej Bianca</strong> <br>
+                <strong>Cabunoc, Trisha Nicole</strong> <br>
+                <strong>Dillo, Maria Lourdes</strong> <br>
+                <strong>Enriquez, Lance Gabriel</strong> <br>
+                <strong>Nino, Mae Q.</strong> <br>
+                <strong>Subang, Reymart O.</strong> 
+              </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+          <div class="card">
+            <div class="card-icon">🤝</div>
+            <h4>Contributors</h4>
+            <div class="about-card-text collapsed">
+              <p><strong>Higaonon People of Nahilaran Dansolihon</strong> <br>
+                <strong>Higaonon People of Tablon</strong>
+                 </p>
+            </div>
+            <button class="read-more-btn" onclick="toggleReadMore(this)">Read more</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="flow-line"></div>
+
+      <section id="contact" class="section">
+        <h3>Contact Us</h3>
+        <div class="placeholder-content">
+          <p>
+            Should you have further questions, or wanted to know more about the higaonon songs and dances presented in this page, you can send a message
+            through the contact information below. 
+          </p>
+        </div>
+
+        <div class="content-grid-2">
+          <div class="card">
+            <div class="card-icon">📧</div>
+            <h4>Email</h4>
+            <p><strong>Lead Researcher:</strong> blanquero.bianca179@gmail.com <br>
+              <strong>Assistant Leader:</strong> cabunoctrisha25@gmail.com <br>
+              <strong>Dansolihon:</strong> nahilaranancestraldomain@gmail.com <br>
+               leamay.ibarra@ncip.gov.ph
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📱</div>
+            <h4>Phone</h4>
+            <p><strong>Lead Researcher-</strong> +63 965 591 4446 <br>
+            <strong>Assistant Leader-</strong> +63 926 110 2445 <br>
+            <strong>Nahilaran Dansolihon-</strong> +63 999 150 5386 <br>
+            <strong>Tablon-</strong> +63 953 152 7097 <br>
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Higaonon Indigenous People</p>
+      <p>Preserving tradition, Celebrating culture</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#tradition">Tradition</a>
+        <a href="#acknowledgement">Acknowledgement</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
